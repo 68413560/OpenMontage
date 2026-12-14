@@ -97,32 +97,25 @@ A maneira mais fácil de começar é com o **[OpenMontage Studio](https://openmo
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><strong>Trocar personagens</strong><video src="https://github.com/user-attachments/assets/a72cf26a-7323-4377-92a2-84914cd7dbe3" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Recortar fotos</strong><video src="https://github.com/user-attachments/assets/c4f55e2d-3ef9-4045-b724-ffa359086c3b" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Aumentar resolução</strong><video src="https://github.com/user-attachments/assets/015a413b-1c3e-4261-8026-8cafa3c020fd" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>Recortar fotos</strong><video src="https://github.com/user-attachments/assets/dad4f445-775a-4b25-8dcf-9991a69f5583" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>Aumentar resolução</strong><video src="https://github.com/user-attachments/assets/2229b4e8-f2eb-4751-8c0c-89a2eb537cf9" controls></video></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><strong>Edição ágil</strong><video src="https://github.com/user-attachments/assets/74f05e67-5632-401c-b377-d1bb6f83fc35" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Cortes no ritmo</strong><video src="https://github.com/user-attachments/assets/c1337093-a354-4358-bf8b-fb08c32ca5df" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Podcast multicâmera</strong><video src="https://github.com/user-attachments/assets/bd58017b-3dc0-446c-b469-4c2e14fe7bad" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>Edição ágil</strong><video src="https://github.com/user-attachments/assets/6ba8c8de-843c-4325-9e2a-1877fabffac3" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>Cortes no ritmo</strong><video src="https://github.com/user-attachments/assets/0fdbea9b-2931-4f0e-8819-d2e6138eca4f" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>Podcast multicâmera</strong><video src="https://github.com/user-attachments/assets/1e267df2-f520-424a-b3b7-c1d88f025cd3" controls></video></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><strong>Mudar velocidade</strong><video src="https://github.com/user-attachments/assets/14054e72-9e9b-45f5-9c25-d7b452fef5e3" controls></video></td>
     <td align="center" valign="top" width="33%"><strong>Enquadramento vertical</strong><video src="https://github.com/user-attachments/assets/2a7a35c9-938e-47c9-b6d8-e9529495ae26" controls></video></td>
     <td align="center" valign="top" width="33%"><strong>Estabilização</strong><video src="https://github.com/user-attachments/assets/2a6b8232-0c8e-4da0-8598-9a3c66e3705f" controls></video></td>
+    <td align="center" valign="top" width="33%"><strong>Legendas estilizadas</strong><video src="https://github.com/user-attachments/assets/482e7ea4-b036-40d2-ab8e-3802a1ed120d" controls></video></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><strong>Design de som</strong><video src="https://github.com/user-attachments/assets/fc1e8011-738e-4170-86fe-89823c2f846a" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Voz e música</strong><video src="https://github.com/user-attachments/assets/8b5aefcf-9b90-4f8d-936e-c15ddb7f7a6c" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Duração da música</strong><video src="https://github.com/user-attachments/assets/b3550d27-da4e-4b5b-ac03-f790b4fdf03d" controls></video></td>
-  </tr>
-  <tr>
+    <td align="center" valign="top" width="33%"><strong>Duração da música</strong><video src="https://github.com/user-attachments/assets/5aa6fa9f-c01f-4739-b364-87de81cba82f" controls></video></td>
     <td align="center" valign="top" width="33%"><strong>Dublagem</strong><video src="https://github.com/user-attachments/assets/757b8288-803b-47bd-b5f7-e1a6db49cb7f" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Legendas estilizadas</strong><video src="https://github.com/user-attachments/assets/482e7ea4-b036-40d2-ab8e-3802a1ed120d" controls></video></td>
-    <td align="center" valign="top" width="33%"><strong>Buscar clipes</strong><video src="https://github.com/user-attachments/assets/80c27f42-df69-44a8-9033-86172f6e1a8f" controls></video></td>
   </tr>
 </table>
-
-</details>
 
 <p align="center">
   <a href="https://www.youtube.com/@OpenMontage?sub_confirmation=1"><strong>Inscreva-se no @OpenMontage no YouTube</strong></a> para ver os vídeos novos assim que saem — cada vídeo traz o prompt completo, a pipeline, as ferramentas usadas e o custo, para que você possa reproduzi-lo.
